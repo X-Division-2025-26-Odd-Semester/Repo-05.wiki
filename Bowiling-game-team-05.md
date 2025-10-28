@@ -1,6 +1,28 @@
+# 🏆 Bowling Mechatronic Project Team
+
+## 👨‍🏫 Mentor
+**NANDISH HUMBI Sir**
+
+---
+
+## 👩‍💻 Team Information
+
+| SL No | Name of the Student | Roll Number | USN           | Email ID                       | Phone Number |
+|:------:|--------------------|:-------------:|:--------------|:--------------------------------|:--------------:|
+| 1 | Shweta | 2451 | 01FE25BEE122 | [01fe25bee122@kletech.ac.in](mailto:01fe25bee122@kletech.ac.in) | 9019037864 |
+| 2 | Bhavani | 2464 | 01FE25BEE135 | [01fe25bee135@kletech.ac.in](mailto:01fe25bee135@kletech.ac.in) | 8867176520 |
+| 3 | Aishwarya | 2468 | 01FE25BEE139 | [01fe25bee139@kletech.ac.in](mailto:01fe25bee139@kletech.ac.in) | 6362484790 |
+| 4 | Swati | 2466 | 01FE25BEE137 | [01fe25bee137@kletech.ac.in](mailto:01fe25bee137@kletech.ac.in) | 9844516820 |
+| 5 | Basavaraj | 2405 | 01FE25BEE068 | [01fe25bee068@kletech.ac.in](mailto:01fe25bee068@kletech.ac.in) | 9380016484 |
+| 6 | Nagaraj | 2408 | 01FE25BEE071 | [01fe25bee071@kletech.ac.in](mailto:01fe25bee071@kletech.ac.in) | 6362361403 |
+
+---
 THE PROBLEM DEFINATION
 
 Need Statement: Game Zone
+To design a mini bowling game where the ball is automatically launched towards the pins and after each round the pins reset using mechanical means.And the should allow the user to control the certain variables, such as the speed and angle of the ball release, and game should continue smoothly without manual intervention.
+
+
 To design a mini bowling game where the ball is automatically launched towards the pins and after each round the pins reset using mechanical means.And the should allow the user to control the certain variables, such as the speed and angle of the ball release, and game should continue smoothly without manual intervention.
 
 
