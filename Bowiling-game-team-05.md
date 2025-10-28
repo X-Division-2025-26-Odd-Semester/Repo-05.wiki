@@ -23,10 +23,6 @@ Need Statement: Game Zone
 To design a mini bowling game where the ball is automatically launched towards the pins and after each round the pins reset using mechanical means.And the should allow the user to control the certain variables, such as the speed and angle of the ball release, and game should continue smoothly without manual intervention.
 
 
-To design a mini bowling game where the ball is automatically launched towards the pins and after each round the pins reset using mechanical means.And the should allow the user to control the certain variables, such as the speed and angle of the ball release, and game should continue smoothly without manual intervention.
-
-
-
 # TEAM NUMBER – 05  
 ## Project Specification Table  
 
